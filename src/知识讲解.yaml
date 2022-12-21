@@ -208,6 +208,8 @@ $schema: Dialog
             自动播放: 是
             说: 
             - 很不错！期待下一次再会，继续加油！
+        - 图片:
+            地址: https://static.cleword.cn/uploads/f7cd58e0/6oFHMzd-t0N4P8JcRtqxV.webp.png     
       - 模式: 我可能还需要再看看
         内容:   
         - 发言:
