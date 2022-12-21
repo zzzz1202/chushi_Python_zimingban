@@ -11,10 +11,5 @@ $schema: Slideshow
     - 图文:
         图片: https://static.cleword.cn/uploads/f7cd58e0/TnxzXW0I3x9SC1dCyIhwo.webp.png
         文本: |
-              ###🪜初识 Python
-    - 图文:
-        图片: https://static.cleword.cn/uploads/f7cd58e0/hAK0eSUDZt-eJO3fldO6i.webp.png
-        文本: |
-              ###我们一起
-                   🧐探求：        
+              ###🪜初识 Python    
     - 跳转: 知识讲解
