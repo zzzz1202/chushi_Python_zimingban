@@ -60,7 +60,7 @@ $schema: Dialog
         谁: 吴枫  
         自动播放: 是
         说:
-        - 今天，会有两个同学与你一起学习。 
+        - 今天除了你，还会有两个同学和你一起学习。 
     - 人物简介:
           - 链接: https://static.cleword.cn/uploads/f7cd58e0/3BgScxePnGKJ_9U9rFQ8p.webp.png 
             姓名: 小聂
@@ -75,6 +75,9 @@ $schema: Dialog
             详情: |
                 “希望通过学习Python，可以为我的工作助力！”
     - 旁白: 点击他们的头像，认识一下吧～
+    - 单选:
+        选项:
+        - 👌
     - 发言:
         谁: 吴枫  
         自动播放: 是
