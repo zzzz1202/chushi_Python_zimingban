@@ -60,7 +60,7 @@ $schema: Dialog
         谁: 吴枫  
         自动播放: 是
         说:
-        - 今天除了你，还会有两个同学和你一起学习。 
+        - 除了你，还会有两个同学和你一起学习。 
     - 人物简介:
           - 链接: https://static.cleword.cn/uploads/f7cd58e0/3BgScxePnGKJ_9U9rFQ8p.webp.png 
             姓名: 小聂
