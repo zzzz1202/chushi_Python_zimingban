@@ -84,9 +84,9 @@ $schema: Dialog
         说:
         - |
          这节课是第一课，比较有趣🌟你可以学到：
-         - 如何借Python打印出“Hello world！”
-         - 如何用Python来注释？
-         - 如何凭Python解决你的小学数学甚至奥数？
+         - 如何借Python**打印**出“Hello world！”
+         - 如何用Python来**注释**？
+         - 如何凭Python解决你的小学**数学**甚至奥数？
          - ……
     - 发言:
         谁: 小聂
