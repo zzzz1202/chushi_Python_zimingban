@@ -80,7 +80,7 @@ $schema: Dialog
           - 名词: "Hello World!"
             解释: |
               将 `print()` 函数中的 ___ 替换为字符串 Hello world！。
-    - 旁白: 这个任务很简单！快来试试吧！如果遇到困难，你可以点击"Hello World!" 有提示 
+    - 旁白: 如果遇到困难，可以点击"Hello World!" 有提示✅ 
 
     - 沙盒:
         代码: print("____")
