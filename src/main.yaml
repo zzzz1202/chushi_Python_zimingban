@@ -214,8 +214,11 @@ $schema: Dialog
             - 没事，我这里准备了一份思维导图。再帮你理一理吧～我们真的学会才是最重要的。
         - 图片:
             地址: https://static.cleword.cn/uploads/f7cd58e0/6oFHMzd-t0N4P8JcRtqxV.webp.png
-           
-        
+        - 发言:
+            谁: 吴枫
+            自动播放: 是
+            说: 
+            - 好的，那我们本次课程就到这里了。期待下一次再会，继续加油！           
     - 撒花: 
     - 完课: 
     - 结束:
