@@ -1,7 +1,7 @@
 {
   "name": "初识 Python 子铭版",
   "description": "这节课我们会一起了解Python和工作区的基础知识，学习简单的数学运算并打印出来。",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "main": "main",
   "input": "src",
   "output": "out",
