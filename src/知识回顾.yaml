@@ -9,14 +9,14 @@ $schema: Dialog
   
 
   人物列表:
-    - 姓名: 吴枫  
+    - 姓名: 吴枫  #第一个人物昵称
       地址: https://res.pandateacher.com/QKNAE4A61668520897794.jpg
-    - 姓名: 小聂  
+    - 姓名: 小5 
       方向: right   
-      地址: https://static.cleword.cn/uploads/f7cd58e0/ZQpTf3SaG8ZmICZ_jKyiF.webp.png
-    - 姓名: 张萌 
+      地址: https://res.pandateacher.com/UKIHOUY51672333081367.png
+    - 姓名: 小南
       方向: right   
-      地址: https://static.cleword.cn/uploads/f7cd58e0/zyCCO7ogRxVIPCIBSjUNE.webp.jpeg
+      地址: https://res.pandateacher.com/Z6J8BCVK1672333063045.jpg
 
 
   内容:
@@ -34,12 +34,12 @@ $schema: Dialog
         说:
           - 我先不说，你们先想想今天都学到了什么？
     - 发言:
-        谁: 小聂
+        谁: 小南
         说:
         - |
          用Python计算加减乘除，还有一些复杂计算
     - 发言:
-        谁: 张萌
+        谁: 小5
         说:
         - |
          打印……🤔还有什么来着？
@@ -51,7 +51,7 @@ $schema: Dialog
       - 模式: 注释
         内容:   
         - 发言:
-            谁: 张萌
+            谁: 小5
             自动播放: 是
             说: 
             - 没错就是注释！谢谢提醒！
@@ -94,7 +94,7 @@ $schema: Dialog
         说:
           - OK！现在清晰了吗？
     - 发言:
-        谁: 小聂
+        谁: 小南
         说:
         - |
          嗯嗯，清晰

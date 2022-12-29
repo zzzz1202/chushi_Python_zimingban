@@ -13,14 +13,14 @@ $schema: Dialog
   
 
   人物列表:
-    - 姓名: 吴枫  
+    - 姓名: 吴枫  #第一个人物昵称
       地址: https://res.pandateacher.com/QKNAE4A61668520897794.jpg
-    - 姓名: 小聂  
+    - 姓名: 小5 
       方向: right   
-      地址: https://static.cleword.cn/uploads/f7cd58e0/ZQpTf3SaG8ZmICZ_jKyiF.webp.png
-    - 姓名: 张萌 
+      地址: https://res.pandateacher.com/UKIHOUY51672333081367.png
+    - 姓名: 小南
       方向: right   
-      地址: https://static.cleword.cn/uploads/f7cd58e0/zyCCO7ogRxVIPCIBSjUNE.webp.jpeg
+      地址: https://res.pandateacher.com/Z6J8BCVK1672333063045.jpg
 
 
   内容:
@@ -45,7 +45,7 @@ $schema: Dialog
          我们尝试用Python**打印**一些东西！
          - 这里会用到 **print()** 函数。
     - 发言:
-        谁: 小聂
+        谁: 小南
         说:
         - |
          打印？🤔需要打印机吗？
@@ -159,7 +159,7 @@ $schema: Dialog
             第二句话
             ```
     - 发言:
-        谁: 小聂
+        谁: 小南
         说:
         - |
          哇哦
@@ -176,7 +176,7 @@ $schema: Dialog
         代码文件名: 注释
         案例: 入门
     - 发言:
-        谁: 张萌
+        谁: 小5
         说:
         - |
          确实只输出了“第二句话”。

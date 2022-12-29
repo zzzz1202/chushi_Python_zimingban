@@ -13,14 +13,14 @@ $schema: Dialog
   
 
   人物列表:
-    - 姓名: 吴枫  
+    - 姓名: 吴枫  #第一个人物昵称
       地址: https://res.pandateacher.com/QKNAE4A61668520897794.jpg
-    - 姓名: 小聂  
+    - 姓名: 小5 
       方向: right   
-      地址: https://static.cleword.cn/uploads/f7cd58e0/ZQpTf3SaG8ZmICZ_jKyiF.webp.png
-    - 姓名: 张萌 
+      地址: https://res.pandateacher.com/UKIHOUY51672333081367.png
+    - 姓名: 小南
       方向: right   
-      地址: https://static.cleword.cn/uploads/f7cd58e0/zyCCO7ogRxVIPCIBSjUNE.webp.jpeg
+      地址: https://res.pandateacher.com/Z6J8BCVK1672333063045.jpg
 
 
   内容:
@@ -54,7 +54,7 @@ $schema: Dialog
              * 乘法：\*
              * 除法：/ 
     - 发言:
-        谁: 小聂
+        谁: 小南
         说:
         - |
          就这？这不跟诺基亚上面用计算机一样？
@@ -86,7 +86,7 @@ $schema: Dialog
         说:
           - 看到了吗？最下面输出的是不是「500+20」？
     - 发言:
-        谁: 小聂
+        谁: 小南
         说:
         - |
          还真是
@@ -165,7 +165,7 @@ $schema: Dialog
         说:
           - 怎样？用 Python 做计算器是不是还挺好用的？
     - 发言:
-        谁: 小聂
+        谁: 小南
         说:
         - |
          切，这还不如我手机上自带的计算机方便呢？还费这劲干啥…
@@ -235,12 +235,12 @@ $schema: Dialog
         说:
           - 选A的该敲脑袋！你们来说说为啥
     - 发言:
-        谁: 张萌
+        谁: 小5
         说:
         - |
          上面讲到过，加引号后表达式不会被计算，会直接被输出
     - 发言:
-        谁: 小聂
+        谁: 小南
         说:
         - |
          哎呀，只想着替换______，忘了还有“ ”
@@ -261,7 +261,7 @@ $schema: Dialog
         代码文件名: 指数计算
         案例: 数学
     - 发言:
-        谁: 张萌
+        谁: 小5
         说:
         - |
          我记得这个！上学的时候老师说过，强调的是日积月累进步的重要性。

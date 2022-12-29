@@ -35,12 +35,12 @@ $schema: Dialog
   人物列表:
     - 姓名: 吴枫  #第一个人物昵称
       地址: https://res.pandateacher.com/QKNAE4A61668520897794.jpg
-    - 姓名: 小聂  
+    - 姓名: 小5 
       方向: right   
-      地址: https://static.cleword.cn/uploads/f7cd58e0/ZQpTf3SaG8ZmICZ_jKyiF.webp.png
-    - 姓名: 张萌 
+      地址: https://res.pandateacher.com/UKIHOUY51672333081367.png
+    - 姓名: 小南
       方向: right   
-      地址: https://static.cleword.cn/uploads/f7cd58e0/zyCCO7ogRxVIPCIBSjUNE.webp.jpeg
+      地址: https://res.pandateacher.com/Z6J8BCVK1672333063045.jpg
 
 
   内容:
@@ -63,17 +63,18 @@ $schema: Dialog
         - 对了，这里有两个同学将与你一起学习。 
     - 人物简介:
           - 链接: https://static.cleword.cn/uploads/f7cd58e0/3BgScxePnGKJ_9U9rFQ8p.webp.png 
-            姓名: 小聂
-            标题: 「大学生」有时间、精力～
+            姓名: 小南
+            标题: 喜欢探寻新鲜事物，对Python充满好奇
             简介: 人物介绍
             详情: |
-                “我来看看Python难不难😎”
+                “来看看看Python难不难😎”
           - 链接: https://static.cleword.cn/uploads/f7cd58e0/N1pROWCgkOoLOV2D3cOHu.webp.jpeg 
-            姓名: 张萌
-            标题: 「职场新人」没有编程基础
+            姓名: 小5
+            标题: 工作事项重复度高，没有编程基础
             简介: 人物介绍
             详情: |
-                “希望通过学习Python，可以为我的工作助力！”
+                “希望通过学习Python，可以为工作助力”
+
     - 旁白: 点击他们的头像，认识一下吧～
     - 单选:
         选项:
@@ -89,12 +90,12 @@ $schema: Dialog
          - 如何凭Python解决你的小学**数学**甚至奥数？
          - ……
     - 发言:
-        谁: 小聂
+        谁: 小南
         说:
         - |
          哇哦～Python还能解数学？酷诶！
     - 发言:
-        谁: 张萌
+        谁: 小5
         说:
         - |
          那难吗？
@@ -138,7 +139,7 @@ $schema: Dialog
     
     
     - 发言:
-        谁: 小聂
+        谁: 小南
         说:
         - |
          数学？Python还能做数学题不成？
