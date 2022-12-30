@@ -1,7 +1,7 @@
 {
-  "name": "初识 Python 子铭版",
-  "description": "这节课我们会一起了解Python和工作区的基础知识，学习简单的数学运算并打印出来。",
-  "version": "0.0.2",
+  "name": "初识 Python",
+  "description": "Python 的基础知识，学习一些简单的数学操作，并打印结果。",
+  "version": "0.0.1",
   "main": "main",
   "input": "src",
   "output": "out",
@@ -12,5 +12,5 @@
     "name": "Surfer",
     "url": "https://cleword.cn/client/surfer/#/system"
   },
-  "cover": "https://static.cleword.cn/uploads/4d6a2cbc/tnT-d-hLafEvIjPGZ3lOZ.webp.png"
+  "cover": "https://static.cleword.cn/uploads/5895f0c1/rmOSM316lLsOTdQZQQZ8W.webp.png"
 }
