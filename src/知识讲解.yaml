@@ -48,37 +48,37 @@ $schema: Dialog
         标题: 课程引入
         等级: 1
     
-    
+    - 旁白: 点击屏幕下方Enter键，分享内容就会继续。
     
     - 发言:
         谁: 吴枫  
         自动播放: 是
         说:
         - 同学你好，我是吴枫！欢迎来到我们的课程👏
-        - 今天就由我来带领你 **初识Python** 。
+        - 今天就由我来带领你 **认识Python** 。
     - 发言:
         谁: 吴枫  
         自动播放: 是
         说:
-        - 对了，这里有两个同学将与你一起学习。 
+        - 对了，会有两个朋友和你一起学习。
     - 人物简介:
-          - 链接: https://static.cleword.cn/uploads/f7cd58e0/3BgScxePnGKJ_9U9rFQ8p.webp.png 
+          - 链接: https://res.pandateacher.com/Z6J8BCVK1672333063045.jpg
             姓名: 小南
             标题: 喜欢探寻新鲜事物，对Python充满好奇
             简介: 人物介绍
             详情: |
                 “来看看看Python难不难😎”
-          - 链接: https://static.cleword.cn/uploads/f7cd58e0/N1pROWCgkOoLOV2D3cOHu.webp.jpeg 
+          - 链接: https://res.pandateacher.com/UKIHOUY51672333081367.png
             姓名: 小5
             标题: 工作事项重复度高，没有编程基础
             简介: 人物介绍
             详情: |
                 “希望通过学习Python，可以为工作助力”
 
-    - 旁白: 点击他们的头像，认识一下吧～
+    - 旁白: 点击他们的头像，认识一下吧~
     - 单选:
         选项:
-        - 👌
+        - 你好！一起努力的队友~
     - 发言:
         谁: 吴枫  
         自动播放: 是
@@ -103,7 +103,7 @@ $schema: Dialog
         谁: 吴枫  
         自动播放: 是
         说:
-        - 不难，但需要细心哦
+        - 不难，但需要细心哦！
         - 你准备好了吗？
     - 单选:
         选项:
