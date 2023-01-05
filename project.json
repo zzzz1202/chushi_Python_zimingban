@@ -1,7 +1,7 @@
 {
-  "name": "初识 Python",
+  "name": "初识 Python 💻",
   "description": "Python 的基础知识，学习一些简单的数学操作，并打印结果。",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "main": "main",
   "input": "src",
   "output": "out",
