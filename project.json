@@ -1,7 +1,7 @@
 {
   "name": "初识 Python 💻",
   "description": "Python 的基础知识，学习一些简单的数学操作，并打印结果。",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "main": "main",
   "input": "src",
   "output": "out",
@@ -12,5 +12,5 @@
     "name": "Surfer",
     "url": "https://cleword.cn/client/surfer/#/system"
   },
-  "cover": "https://static.cleword.cn/uploads/5895f0c1/rmOSM316lLsOTdQZQQZ8W.webp.png"
+  "cover": "https://static.cleword.cn/uploads/5895f0c1/vCsBN8lEApbDdCQ58uitX.webp.png"
 }
